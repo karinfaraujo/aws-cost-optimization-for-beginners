@@ -1,7 +1,7 @@
 # RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
 **Data:** 04/12/2025  
 **Empresa:** Abstergo Industries  
-**Responsável:** Karin Araújo  
+**Responsável:** Karin Araujo  
 
 ## Introdução
 Este relatório apresenta o processo de implementação de serviços AWS na empresa Abstergo Industries, com foco em redução imediata de custos operacionais.
