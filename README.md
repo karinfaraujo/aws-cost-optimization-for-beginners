@@ -56,7 +56,7 @@ Este projeto foi criado para:
 
 ---
 
-## ✨ Autor  
+## ✨ Autora  
 **Karin Araujo**
 
 ---
