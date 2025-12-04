@@ -30,4 +30,3 @@ A implementação gerou economia imediata e otimização dos recursos de infraes
 
 ## Assinatura
 Karin Araujo
-Responsável pelo Projeto
